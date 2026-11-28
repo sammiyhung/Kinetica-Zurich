@@ -1,0 +1,6 @@
+{
+  "name": "Kinetica Zurich — Pocket Foyer Event Template",
+  "description": "A kinetic architectural microsite template for tech symposia, summits, and launches built for Pocket Foyer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--pf-canvas, #F5F4F0);
+    color: var(--pf-ink, #141413);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Subtle architectural drafting paper texture */
+.paper-grain {
+  background-image: radial-gradient(rgba(20, 20, 19, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Fine architectural millimeter grid */
+.drafting-grid {
+  background-image:
+    linear-gradient(to right, rgba(20, 20, 19, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 20, 19, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Perforation notch pattern for the admission credential */
+.perforation-line {
+  background-image: radial-gradient(circle, #F5F4F0 4px, transparent 4.5px);
+  background-size: 16px 10px;
+  background-position: center;
+  background-repeat: repeat-x;
+}
+
+/* Balanced headlines without orphan words */
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F4F0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 20, 19, 0.22);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(20, 20, 19, 0.45);
+}
